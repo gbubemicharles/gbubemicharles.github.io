@@ -1,0 +1,166 @@
+
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --background: #0b1220;
+    --surface: #172235;
+    --primary: #60a5fa;
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+    --border: #263549;
+}
+
+body {
+    margin: 0;
+    padding: 32px 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 680px;
+    margin: 0 auto;
+}
+
+.profile {
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.avatar {
+    width: 88px;
+    height: 88px;
+    margin: 24px auto;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--surface);
+    color: var(--primary);
+    font-size: 30px;
+    font-weight: bold;
+    border: 1px solid var(--border);
+}
+
+.eyebrow {
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: var(--muted);
+}
+
+h1 {
+    font-size: 36px;
+    margin: 12px 0;
+}
+
+.headline {
+    color: var(--primary);
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.specialisations {
+    font-size: 14px;
+    color: var(--muted);
+}
+
+.summary {
+    color: #cbd5e1;
+    font-size: 15px;
+}
+
+.links {
+    display: grid;
+    gap: 12px;
+    margin: 32px 0;
+}
+
+.link {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 20px;
+    background: var(--surface);
+    color: var(--text);
+    text-decoration: none;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    font-weight: 500;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.link:hover {
+    background: #23364b;
+    transform: translateY(-2px);
+}
+
+.link:focus-visible {
+    outline: 3px solid var(--primary);
+    outline-offset: 3px;
+}
+
+.link.primary {
+    background: #2563eb;
+    border-color: #2563eb;
+}
+
+.link.primary:hover {
+    background: #1d4ed8;
+}
+
+.expertise-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.expertise-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 16px;
+}
+
+.expertise-card h3 {
+    color: var(--primary);
+    font-size: 15px;
+    margin: 0 0 8px;
+}
+
+.expertise-card p {
+    font-size: 13px;
+    color: var(--muted);
+    margin: 0;
+}
+
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 12px;
+}
+
+@media (max-width: 380px) {
+    .expertise-grid {
+        grid-template-columns: 1fr;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .link {
+        transition: none;
+    }
+
+    .link:hover {
+        transform: none;
+    }
+}
