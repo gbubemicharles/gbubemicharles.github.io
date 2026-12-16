@@ -273,3 +273,23 @@ footer {
     }
 
 }
+
+/* Professional certifications */
+
+.certification-list {
+    padding-left: 20px;
+    margin-bottom: 0;
+}
+
+.certification-list li {
+    padding: 8px 0;
+}
+
+.certification-list a {
+    color: var(--primary);
+    text-decoration: none;
+}
+
+.certification-list a:hover {
+    text-decoration: underline;
+}
